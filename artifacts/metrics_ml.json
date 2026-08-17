@@ -1,0 +1,15 @@
+{
+  "LogisticRegression": {
+    "accuracy": 0.0775,
+    "macro_f1": 0.0747,
+    "cv_accuracy_mean": 0.0857,
+    "cv_accuracy_std": 0.0097
+  },
+  "RandomForest": {
+    "accuracy": 0.0876,
+    "macro_f1": 0.0866,
+    "cv_accuracy_mean": 0.0882,
+    "cv_accuracy_std": 0.0096
+  },
+  "best": "RandomForest"
+}

@@ -1,0 +1,155 @@
+{
+  "numeric": {
+    "Logical quotient rating": {
+      "min": 1,
+      "max": 9,
+      "median": 5
+    },
+    "hackathons": {
+      "min": 0,
+      "max": 6,
+      "median": 3
+    },
+    "coding skills rating": {
+      "min": 1,
+      "max": 9,
+      "median": 5
+    },
+    "public speaking points": {
+      "min": 1,
+      "max": 9,
+      "median": 5
+    }
+  },
+  "ordinal": {
+    "reading and writing skills": [
+      "poor",
+      "medium",
+      "excellent"
+    ],
+    "memory capability score": [
+      "poor",
+      "medium",
+      "excellent"
+    ]
+  },
+  "binary": {
+    "self-learning capability?": [
+      "no",
+      "yes"
+    ],
+    "Extra-courses did": [
+      "no",
+      "yes"
+    ],
+    "Taken inputs from seniors or elders": [
+      "no",
+      "yes"
+    ],
+    "worked in teams ever?": [
+      "no",
+      "yes"
+    ],
+    "Introvert": [
+      "no",
+      "yes"
+    ]
+  },
+  "nominal": {
+    "certifications": [
+      "app development",
+      "distro making",
+      "full stack",
+      "hadoop",
+      "information security",
+      "machine learning",
+      "python",
+      "r programming",
+      "shell programming"
+    ],
+    "workshops": [
+      "cloud computing",
+      "data science",
+      "database security",
+      "game development",
+      "hacking",
+      "system designing",
+      "testing",
+      "web technologies"
+    ],
+    "Interested subjects": [
+      "Computer Architecture",
+      "IOT",
+      "Management",
+      "Software Engineering",
+      "cloud computing",
+      "data engineering",
+      "hacking",
+      "networks",
+      "parallel computing",
+      "programming"
+    ],
+    "interested career area": [
+      "Business process analyst",
+      "cloud computing",
+      "developer",
+      "security",
+      "system developer",
+      "testing"
+    ],
+    "Type of company want to settle in?": [
+      "BPA",
+      "Cloud Services",
+      "Finance",
+      "Product based",
+      "SAaS services",
+      "Sales and Marketing",
+      "Service Based",
+      "Testing and Maintainance Services",
+      "Web Services",
+      "product development"
+    ],
+    "Interested Type of Books": [
+      "Action and Adventure",
+      "Anthology",
+      "Art",
+      "Autobiographies",
+      "Biographies",
+      "Childrens",
+      "Comics",
+      "Cookbooks",
+      "Diaries",
+      "Dictionaries",
+      "Drama",
+      "Encyclopedias",
+      "Fantasy",
+      "Guide",
+      "Health",
+      "History",
+      "Horror",
+      "Journals",
+      "Math",
+      "Mystery",
+      "Poetry",
+      "Prayer books",
+      "Religion-Spirituality",
+      "Romance",
+      "Satire",
+      "Science",
+      "Science fiction",
+      "Self help",
+      "Series",
+      "Travel",
+      "Trilogy"
+    ],
+    "Management or Technical": [
+      "Management",
+      "Technical"
+    ],
+    "hard/smart worker": [
+      "hard worker",
+      "smart worker"
+    ]
+  },
+  "target": "Suggested Job Role"
+}

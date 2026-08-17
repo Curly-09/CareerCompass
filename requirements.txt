@@ -1,0 +1,17 @@
+# Career Compass - ML Career Prediction & Course Recommendation System
+# Python 3.12 (pinned: TensorFlow 2.16.1 supports Python 3.9-3.12)
+# On Streamlit Community Cloud, set Python version to 3.12 in Advanced settings
+# so the deployed environment matches this file exactly.
+pandas==2.2.2
+numpy==1.26.4
+scikit-learn==1.4.2
+matplotlib==3.8.4
+seaborn==0.13.2
+joblib==1.4.2
+streamlit==1.35.0
+
+# Deep Learning (required — problem statement mandates DL comparison)
+tensorflow==2.16.1
+
+# Testing
+pytest==8.2.0

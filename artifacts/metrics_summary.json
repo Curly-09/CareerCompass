@@ -1,0 +1,14 @@
+{
+  "Baseline (majority class)": {
+    "accuracy": 0.0912,
+    "macro_f1": 0.0139
+  },
+  "ML": {
+    "accuracy": 0.0876,
+    "macro_f1": 0.0866
+  },
+  "DL": {
+    "accuracy": 0.084,
+    "macro_f1": 0.0786
+  }
+}
